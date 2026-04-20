@@ -230,7 +230,7 @@ The `index.html` file follows HTML5 semantic standards and is structured into lo
 #### 9. Footer (`<footer>`)
 ```html
 <footer>
-    <p>&copy; 2024 Kanna Tanish. All rights reserved.</p>
+    <p>&copy; 2026 Kanna Tanish. All rights reserved.</p>
 </footer>
 ```
 
@@ -974,5 +974,5 @@ For questions or contributions, please refer to the main README.md file.
 
 ---
 
-**Last Updated: April 2024**
+**Last Updated: April 2026**
 **Version: 1.0.0**
