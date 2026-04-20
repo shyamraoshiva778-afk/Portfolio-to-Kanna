@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanna Tanish | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">Kanna Tanish</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="dark-mode-toggle" aria-label="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <div class="scroll-progress"></div>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span class="accent">Kanna Tanish</span></h1>
+            <p>AIML B.Tech Student & Web Developer</p>
+            <a href="#contact" class="cta-button">Get in Touch</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p class="about-text">
+                I'm an AIML B.Tech student and passionate Web Developer. 
+                I specialize in creating beautiful, functional websites and applications 
+                with a focus on clean code and minimal design. I love exploring new technologies 
+                and bringing ideas to life through thoughtful digital experiences.
+            </p>
+            <div class="skills">
+                <div class="skill float-up"><i class="fab fa-java"></i> Java</div>
+                <div class="skill float-up"><i class="fab fa-css3-alt"></i> CSS</div>
+                <div class="skill float-up"><i class="fab fa-python"></i> Python</div>
+                <div class="skill float-up"><i class="fas fa-code"></i> C</div>
+                <div class="skill float-up"><i class="fas fa-laptop-code"></i> C++</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item float-up">
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-item float-up">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Technologies</div>
+                </div>
+                <div class="stat-item float-up">
+                    <div class="stat-number" data-target="2">0</div>
+                    <div class="stat-label">Years Learning</div>
+                </div>
+                <div class="stat-item float-up">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Commits</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item float-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 - Present</div>
+                        <h3>AIML B.Tech Student</h3>
+                        <p>Pursuing Bachelor's degree in Artificial Intelligence and Machine Learning with focus on web development and data science.</p>
+                    </div>
+                </div>
+                <div class="timeline-item float-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3>Web Developer</h3>
+                        <p>Developed responsive websites and web applications using HTML, CSS, JavaScript, and modern frameworks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item float-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - 2023</div>
+                        <h3>Programming Enthusiast</h3>
+                        <p>Started journey in programming with C, C++, and Python. Built foundational skills in algorithms and data structures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="cards-grid" id="cardsGrid">
+                <article class="project-card float-up" data-category="string" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q1-Remove-Duplicates')" tabindex="0">
+                    <div class="card-glow"></div>
+                    <div class="card-top">
+                        <div class="card-num">01</div>
+                        <div class="card-tags">
+                            <span class="tag tag--string">String</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Remove Duplicate Characters</h3>
+                    <p class="card-desc">
+                        Remove all duplicate characters from a string without using Set — preserving first occurrence order.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">Loops</span>
+                        <span class="concept">Objects</span>
+                        <span class="concept">Strings</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">example</span>
+                            "programming" → "progamin"
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="string" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q2-Character-Frequency')" tabindex="0">
+                    <div class="card-glow"></div>
+                    <div class="card-top">
+                        <div class="card-num">02</div>
+                        <div class="card-tags">
+                            <span class="tag tag--string">String</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Character Frequency</h3>
+                    <p class="card-desc">
+                        Count how many times each character appears and display results in <code>{char:count}</code> format.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">Objects</span>
+                        <span class="concept">Loops</span>
+                        <span class="concept">Formatting</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">example</span>
+                            "hello" → {h:1,e:1,l:2,o:1}
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="string" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q3-First-Non-Repeating')" tabindex="0">
+                    <div class="card-glow"></div>
+                    <div class="card-top">
+                        <div class="card-num">03</div>
+                        <div class="card-tags">
+                            <span class="tag tag--string">String</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">First Non-Repeating Character</h3>
+                    <p class="card-desc">
+                        Find the first character in a string that appears only once — using a two-pass frequency map approach.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">Two-pass Loops</span>
+                        <span class="concept">Objects</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">example</span>
+                            "javascript" → 'j'
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="string" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q4-String-Compression')" tabindex="0">
+                    <div class="card-glow"></div>
+                    <div class="card-top">
+                        <div class="card-num">04</div>
+                        <div class="card-tags">
+                            <span class="tag tag--string">String</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="4,14 10,14 10,20"></polyline>
+                            <polyline points="20,10 14,10 14,4"></polyline>
+                            <line x1="14" y1="10" x2="21" y2="3"></line>
+                            <line x1="3" y1="21" x2="10" y2="14"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">String Compression</h3>
+                    <p class="card-desc">
+                        Compress consecutive repeating characters using loops — no built-in string tricks.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">Nested Loops</span>
+                        <span class="concept">Counters</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">example</span>
+                            "aaabbc" → "a3b2c1"
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="exception" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q5-Exception-Handling')" tabindex="0">
+                    <div class="card-glow card-glow--blue"></div>
+                    <div class="card-top">
+                        <div class="card-num">05</div>
+                        <div class="card-tags">
+                            <span class="tag tag--exception">Exception</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--blue">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Exception Handling</h3>
+                    <p class="card-desc">
+                        Calculator with full error handling — invalid operators, division by zero — using try/catch/finally.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">try/catch/finally</span>
+                        <span class="concept">throw</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">handles</span>
+                            Div by 0 · Invalid Op
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="exception" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q6-Nested-Exception')" tabindex="0">
+                    <div class="card-glow card-glow--blue"></div>
+                    <div class="card-top">
+                        <div class="card-num">06</div>
+                        <div class="card-tags">
+                            <span class="tag tag--exception">Exception</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--blue">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="16,18 22,12 16,6"></polyline>
+                            <polyline points="8,6 2,12 8,18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Nested Exception Handling</h3>
+                    <p class="card-desc">
+                        Parse JSON input with nested try/catch blocks — handles SyntaxErrors with a live syntax-highlighted tree.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">JSON.parse()</span>
+                        <span class="concept">Nested try/catch</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">handles</span>
+                            SyntaxError · Empty Input
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="bom" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q7-Page-Redirect')" tabindex="0">
+                    <div class="card-glow card-glow--purple"></div>
+                    <div class="card-top">
+                        <div class="card-num">07</div>
+                        <div class="card-tags">
+                            <span class="tag tag--bom">BOM</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--purple">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15,3 21,3 21,9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Page Redirect System</h3>
+                    <p class="card-desc">
+                        BOM-powered redirect system using window.confirm() and window.location — shows live browser info.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">window.confirm()</span>
+                        <span class="concept">window.location</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">uses</span>
+                            BOM · navigator · screen
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="bom" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q8-Digital-Clock')" tabindex="0">
+                    <div class="card-glow card-glow--purple"></div>
+                    <div class="card-top">
+                        <div class="card-num">08</div>
+                        <div class="card-tags">
+                            <span class="tag tag--bom">BOM</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--purple">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12,6 12,12 16,14"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Digital Clock</h3>
+                    <p class="card-desc">
+                        Live clock powered by setInterval() — updates every second with HH:MM:SS format and start/stop controls.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">setInterval()</span>
+                        <span class="concept">Date Object</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">format</span>
+                            HH:MM:SS · AM/PM
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="math" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q9-Prime-Numbers')" tabindex="0">
+                    <div class="card-glow card-glow--orange"></div>
+                    <div class="card-top">
+                        <div class="card-num">09</div>
+                        <div class="card-tags">
+                            <span class="tag tag--math">Math</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--orange">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <line x1="12" y1="2" x2="12" y2="6"></line>
+                            <line x1="12" y1="18" x2="12" y2="22"></line>
+                            <line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line>
+                            <line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line>
+                            <line x1="2" y1="12" x2="6" y2="12"></line>
+                            <line x1="18" y1="12" x2="22" y2="12"></line>
+                            <line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line>
+                            <line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Prime Numbers in Range</h3>
+                    <p class="card-desc">
+                        Find all prime numbers between two values using optimized loop-based primality check with √n optimization.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">Math.sqrt()</span>
+                        <span class="concept">Nested Loops</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">range</span>
+                            1 – 100 → 25 primes
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card float-up" data-category="math" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q11-Password-Generator')" tabindex="0">
+                    <div class="card-glow card-glow--orange"></div>
+                    <div class="card-top">
+                        <div class="card-num">10</div>
+                        <div class="card-tags">
+                            <span class="tag tag--math">Math</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--orange">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Password Generator</h3>
+                    <p class="card-desc">
+                        Generate secure passwords with configurable length and character sets — includes strength meter and copy feature.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">Math.random()</span>
+                        <span class="concept">Fisher-Yates</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">output</span>
+                            A9k#mP2x · strength meter
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card project-card--featured float-up" data-category="mini" onclick="openProject('https://github.com/shyamraoshiva778-afk/javascript-operators-conditional-labs/tree/main/Q12-Login-Attempt-System')" tabindex="0">
+                    <div class="card-glow card-glow--red"></div>
+                    <div class="card-top">
+                        <div class="card-num">11</div>
+                        <div class="card-tags">
+                            <span class="tag tag--mini">Mini Project</span>
+                            <span class="tag tag--exception">Exception</span>
+                            <span class="tag tag--bom">BOM</span>
+                        </div>
+                    </div>
+                    <div class="card-icon card-icon--red">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Login Attempt System</h3>
+                    <p class="card-desc">
+                        Full mini-project — 3 attempt limit, error throwing, account lock, attempt log with timestamps and reset system.
+                    </p>
+                    <div class="card-concepts">
+                        <span class="concept">try/catch</span>
+                        <span class="concept">throw</span>
+                        <span class="concept">BOM</span>
+                        <span class="concept">DOM</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-example">
+                            <span class="ex-label">demo</span>
+                            admin / 1234 · 3 attempts
+                        </span>
+                        <div class="card-arrow">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12,5 19,12 12,19"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-site">
+        <div class="container">
+            <div class="featured-card float-up">
+                <div class="featured-content">
+                    <div class="featured-badge">
+                        <i class="fas fa-rocket"></i>
+                        <span>Live Deployment</span>
+                    </div>
+                    <h2>JavaScript Operators & Conditional Labs</h2>
+                    <p class="featured-description">
+                        A comprehensive collection of 12 interactive JavaScript projects showcasing fundamental programming concepts. Each project is built with pure vanilla JavaScript, demonstrating real-world applications of strings, exception handling, BOM operations, and mathematical algorithms.
+                    </p>
+                    <div class="tech-stack">
+                        <div class="tech-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-js"></i>
+                            <span>Vanilla JS</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-code"></i>
+                            <span>JetBrains Mono</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-google"></i>
+                            <span>Google Fonts</span>
+                        </div>
+                    </div>
+                    <div class="featured-info">
+                        <div class="info-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>12 Interactive Projects</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-cube"></i>
+                            <span>Zero Dependencies</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Modern UI/UX Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-action">
+                    <div class="preview-box">
+                        <div class="preview-header">
+                            <div class="preview-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="preview-url">javascript-operators-conditional-la.vercel.app</span>
+                        </div>
+                        <div class="preview-body">
+                            <div class="preview-line"></div>
+                            <div class="preview-line preview-line--short"></div>
+                            <div class="preview-line"></div>
+                            <div class="preview-line preview-line--medium"></div>
+                        </div>
+                    </div>
+                    <a href="https://javascript-operators-conditional-la.vercel.app/index.html" target="_blank" class="featured-button">
+                        <span>Visit Live Site</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <p class="featured-note">
+                        <i class="fas fa-info-circle"></i>
+                        Built with pure vanilla JavaScript — no frameworks, no build tools
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Kanna Tanish. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
